@@ -982,7 +982,7 @@ tr:hover { background: #f6fafc; }
 .speaker-left .bio { text-align: left; }
 .speaker-right .talk-title { color: var(--blue-deep); }
 
-.keynote-people-row .person-card:first-child img {
+#neurips-speakers > .speaker-entry:first-of-type .speaker-left img {
   object-position: center 35%;
 }
 
