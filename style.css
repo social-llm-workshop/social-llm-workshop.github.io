@@ -89,6 +89,14 @@ strong { font-weight: 600; }
   font-style: italic;
 }
 
+.neurips-schedule-table {
+  overflow-x: auto;
+}
+
+.neurips-schedule-table table {
+  min-width: 38rem;
+}
+
 .neurips-theme-list {
   list-style: none;
   margin-left: 0;
