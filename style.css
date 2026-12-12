@@ -998,6 +998,38 @@ tr:hover { background: #f6fafc; }
   object-position: center 35%;
 }
 
+.panelists-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.panelists-row .person-card {
+  width: auto;
+  min-width: 0;
+}
+
+.panelists-row .person-card img {
+  width: 10rem;
+  height: 10rem;
+  max-width: 100%;
+  border: 3px solid var(--panelist-color);
+  box-shadow: 0 4px 12px rgb(0 0 0 / 12%);
+}
+
+.panelists-row .person-card:nth-child(1) { --panelist-color: #e84b69; }
+.panelists-row .person-card:nth-child(2) { --panelist-color: #39cbb8; }
+.panelists-row .person-card:nth-child(3) { --panelist-color: #173d70; }
+.panelists-row .person-card:nth-child(4) { --panelist-color: #172b51; }
+
+@media screen and (max-width: 700px) {
+  .panelists-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media screen and (max-width: 420px) {
+  .panelists-row { grid-template-columns: 1fr; }
+}
+
 .coordinator-card {
   display: flex;
   flex-direction: column;
