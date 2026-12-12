@@ -472,6 +472,10 @@ tr:hover { background: #f5faff; }
   margin-top: 0.4rem;
 }
 
+.speaker-bio p {
+  font-size: 0.95rem;
+}
+
 .talk-stay-tuned {
   color: #555;
   font-size: 1rem;
