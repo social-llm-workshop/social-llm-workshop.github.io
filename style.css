@@ -472,6 +472,30 @@ tr:hover { background: #f5faff; }
   margin-top: 0.4rem;
 }
 
+.cfp-details > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+.cfp-details > summary::-webkit-details-marker { display: none; }
+
+.cfp-toggle-label {
+  color: var(--blue-deep);
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.cfp-details:not([open]) .cfp-collapse,
+.cfp-details[open] .cfp-expand { display: none; }
+.cfp-details > summary h2 { margin-bottom: 0; }
+.cfp-details[open] > summary { margin-bottom: 1.2rem; }
+.cfp-action { margin-bottom: 1rem; }
+
 .speaker-bio p {
   font-size: 0.95rem;
 }
