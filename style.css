@@ -482,6 +482,7 @@ tr:hover { background: #f5faff; }
 }
 
 .cfp-details > summary::-webkit-details-marker { display: none; }
+.cfp-details > summary::marker { content: ""; }
 
 .cfp-toggle-label {
   color: var(--blue-deep);
